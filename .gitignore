@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Secrets (passwords, keys)
+.env
+
+# Build output
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
