@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  display: grid;
+  min-height: 100svh;
+  place-items: center;
+  background: #f6f8fa;
+  color: #17263a;
+  font-family: system-ui, sans-serif;
+  text-align: center;
+}
+
+main {
+  padding: 1.5rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  letter-spacing: -0.04em;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+p {
+  margin: 1rem 0 0;
+  color: #12664f;
+}
+
+p::before {
+  content: "";
+  display: inline-block;
+  width: 0.55rem;
+  height: 0.55rem;
+  margin-right: 0.6rem;
+  border-radius: 50%;
+  background: #15976e;
+  vertical-align: 0.08em;
+}
